@@ -1,0 +1,7 @@
+.hg/
+docs/CONSTITUTIONAL_FOUNDATION
+/build/
+*.o
+*.deb
+*.tar.gz
+.mvcs/

@@ -1,0 +1,23 @@
+/* XPM */
+static char *sage_xpm[] = {
+"16 16 4 1",
+"  c None",
+". c #1A3C34",
+"g c #F9A825",
+"c c #F5F0E8",
+"  ............  ",
+" .gggggggggggg. ",
+" .g..........g. ",
+" .g...gggg...g. ",
+" .g..gg..gg..g. ",
+" .g.gg....gg.g. ",
+" .g.g......g.g. ",
+" .g.g......g.g. ",
+" .g.gg....gg.g. ",
+" .g..gg..gg..g. ",
+" .g...gggg...g. ",
+" .g..........g. ",
+" .g....cc....g. ",
+" .g...cccc...g. ",
+" .gggggggggggg. ",
+"  ............  "};

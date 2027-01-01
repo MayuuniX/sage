@@ -1,0 +1,24 @@
+SAGE - PURPOSE
+==============
+SAGE is a GGUF reader and inference engine.
+Opens a language model file, loads tensors into RAM,
+runs the forward pass, prints generated text.
+No ggml. No llama.cpp. libc + libm only.
+
+Design rules
+------------
+1. Offline. Reads local files. Talks to nothing.
+2. Terminal tool. No framework.
+3. No daemon. Runs when opened, gone when closed.
+4. One binary. One model at a time.
+5. NO fake data. Every weight from disk.
+6. mlock keeps the model in RAM.
+7. 700 MB budget. Larger refused.
+8. Fossil-versioned.
+
+Usage
+-----
+sage11 model.gguf --text "prompt" N
+
+Licence: MayuuniX Free Development Licence v1.0 (MXFDL)
+Contact: mayuujay@gmail.com

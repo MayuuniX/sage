@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=SAGE
+GenericName=GGUF Inference
+Comment=Read a GGUF model. Run it. Print text.
+Exec=x-terminal-emulator -e /home/mayuuej/SAGE/sage-launcher.sh
+Icon=sage
+Terminal=false
+Categories=Development;Utility;
+StartupNotify=true
